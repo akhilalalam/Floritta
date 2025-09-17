@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="flower.css">
+</head>
+<body>
+    <header class="container-fluid">
+        <nav class="row">
+            <div class="col-lg-3 ">
+                <img src="assets1/download.png" alt="" style="width: 150px;">
+            </div>
+            <div class="col-lg-3 p-3">
+                <select class="form-select">
+                    <option>Search for flowers</option>
+                    <option>Roses</option>
+                    <option>Lily</option>
+                    <option>Orchid</option>
+                </select>
+                
+            </div>
+            <div class="col-lg-3 p-3">
+                <button data-bs-target="#enroll" data-bs-toggle="modal" class="w-50 btn btn-primary">Deliver To</button>
+
+            </div>
+            <!--modal starts here-->
+    <div class="modal fade" id="enroll" data-bs-backdrop="static">      
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Choose Your Deliver City</h2>
+                    <button data-bs-dismiss="modal" class="btn-close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Enjoy Handpicked Gifts and Offers Personalised for your Ciy
+                    </p>
+                    <form action="">
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" placeholder="">
+                            <label for="">Enter City Name</label>
+                        </div> 
+                        <h5>Top Cities</h5>
+                        <p>Delhi</p>
+                        <p>Mumbai</p>
+                        <p>Bangalore</p>
+                        <p>Hyderabad</p>
+                        <p>vishakhapatnam</p>
+                        <p>Chennai</p>
+                        <div class="modal-footer">
+                            <button type="button" data-bs-dismiss="modal">close</button>
+                            <input type="submit" class="btn-btn-sucess">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!--modal ends here-->
+    
+            <div class="col-lg-3 p-2">
+                <img data-bs-target="#deliver" data-bs-toggle="modal" src="assets1/download.jpg" alt="" style="width: 50px;">
+                <img  src="assets1/download (2).png" alt="" style="width: 50px;">
+                <img data-bs-target="#cart" data-bs-toggle="modal" src="assets1/download (1).png" alt="" style="width: 50px;">
+                <img data-bs-target="#login" data-bs-toggle="modal" src="assets1/download (1).jpg" alt="" style="width: 50px;">
+                <img src="assets1/download (3).png" alt="" style="width: 50px;">
+            
+            </div>
+        </nav>
+    </header>
+     <!--modal starts here-->
+     <div class="modal fade" id="deliver" data-bs-backdrop="static">      
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Track Your Order. It's Easy.
+                    </h2>
+                    <button data-bs-dismiss="modal" class="btn-close"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="">
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" placeholder="">
+                            <label for="">Order Number</label>
+                        </div> 
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" placeholder="">
+                            <label for="">Email</label>
+                        </div> 
+                        <p style="text-align: center;">What is 8+3</p>
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" placeholder="">
+                            <label for="">Enter captcha</label>
+                        </div> 
+                        <button style="margin-top: 20px;border-color: red; position: relative; left: 25%;"class="w-50 text-bg-danger">Track My Order</button>
+                        <div class="modal-footer">
+                            <button type="button" data-bs-dismiss="modal">close</button>
+                            <input type="submit" class="btn-btn-sucess">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!--modal ends here-->
+    <!--modal starts here-->
+    <div class="modal fade" id="login" data-bs-backdrop="static">      
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Login to Floritta
+                    </h2>
+                    <button data-bs-dismiss="modal" class="btn-close"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="">
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" placeholder="">
+                            <label for="">Continue With Google</label>
+                        </div> 
+                        <p style="text-align: center;">Or using email</p>
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" placeholder="">
+                            <label for="">Your Email Adress</label>
+                        </div>
+                        <p style="text-align: center;">What is 8+3</p>
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" placeholder="">
+                            <label for="">Enter captcha</label>
+                        </div> 
+                        <button style="margin-top: 20px;border-color: red; position: relative; left: 25%;"class="w-50 text-bg-danger">Continue</button>
+                        <div class="modal-footer">
+                            <button type="button" data-bs-dismiss="modal">close</button>
+                            <input type="submit" class="btn-btn-sucess">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!--modal ends here-->
+    <!--modal starts here-->
+    <div class="modal fade" id="cart" data-bs-backdrop="static">      
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5>Looks like you have no items in your shopping cart.
+                    </h5>
+                    <button data-bs-dismiss="modal" class="btn-close"></button>
+                </div>
+                <img src="assets1/empty-cart.png" alt="" style="width: 50%;position: relative;left: 25%;">
+                <div class="modal-body">
+                    <h5>YOUR SHOPPING CART IS EMPTY.
+                    </h5>
+                        <button style="margin-top: 20px; position: relative;left: 25%;     border-color: red;"class="w-50 text-bg-danger">Shop Now</button>
+                        <div class="modal-footer">    
+                            <button type="button" data-bs-dismiss="modal">close</button>
+                            <input type="submit" class="btn-btn-sucess">
+                        </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!--modal ends here-->
+    
+<section class="container-fluid ">
+        <div class="row">
+            <div class="col-lg-6">
+                <img src="assets1/Flowers.jpg" alt="" style="width: 200%;">
+            </div>
+            <div class="col-lg-6 p-5">
+                <h2 class="danger">Online flower delivery</h2>
+                <button class="nav-item">
+                    <a href="#sideNav"  data-bs-toggle="offcanvas" class="nav-link">Rose</a>
+                 </button>    
+                <button>Carnations</button>
+                <button>Orchid</button>
+                <button>Gerberas</button>
+                <button>Lilies</button>
+                <button>Mixed flowers</button>
+                <button style="margin-top: 20px; border-color:grey; position: relative; left: 100px;"class="w-50 text-bg-success ">Shop Now</button>
+                <button class="nav-item">
+                    <a href="#sideNav"  data-bs-toggle="offcanvas" class="nav-link">Contact us</a>
+                 </button>    
+            </div>
+        </div>
+    </section>
+    <!--offcanvas starts here-->
+    <div class="offcanvas offcanvas-end" id="sideNav">
+        <div class="offcanvas-header">
+            <h3>Roses</h3>
+        </div>
+        <div class="offcanvas-body">
+           <img src="assets1/cart 1.jpg" class="w-100 p-2" alt="">
+           <p>Red Rose</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+           <img src="assets1/cart2.jpg" class="w-100 p-2" alt="">
+           <p>Violet Rose</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+           <img src="assets1/cart3.jpg" class="w-100 p-2" alt="">
+           <p>Yellow Rose</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+           <img src="assets1/cart4.jpg" class="w-100 p-2" alt="">
+           <p>Pink Rose</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+           <img src="assets1/cart5.jpg" class="w-100 p-2" alt="">
+           <p>Blue Rose</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+           <img src="assets1/cart6.jpg" class="w-100 p-2" alt="">
+           <p>mixed color roses</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+           <img src="assets1/cart7.jpg" class="w-100 p-2" alt="">
+           <p>Green Rose</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+           <img src="assets1/cart8.jpg" class="w-100 p-2" alt="">
+           <p>White Rose</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+           <img src="assets1/cart9.jpg" class="w-100 p-2" alt="">
+           <p>Orange Rose</p>
+           <p>RS:400</p>
+           <button>Add to Cart</button>
+        </div>
+        <button  style="width: 50%; position: relative; left: 25%;">Go To Cart</button>
+    </div>
+    <!--offcanvas ends here-->
+ 
+    <section class="container-fluid p-3">
+        <h1 style="text-align: center;">About Floritta</h1>
+        <h6 style="text-align: center;">Flower Shop</h6>
+        <div class="row">
+            <div class="col-lg-6">
+                <img src="assets1/Roses-DT_2560X1790.png" alt="" style="width: 100%; height: auto;">
+            </div>
+            <div class="col-lg-6">
+                <h2>Roses</h2>
+                <p>Roses are some of the most popular and beloved flowers in the world, often associated with love, beauty, and passion.
+                     They come in a wide variety of colors, each carrying its own symbolic meaning:</p>
+
+                    <p>Red Roses: Love, romance, and respect.</p>
+                    <p>White Roses: Purity, innocence, and new beginnings.</p>
+                    <p>Yellow Roses: Friendship, joy, and good health.</p>
+                    <p>Pink Roses: Gratitude, admiration, and sweetness.</p>
+                    <p>Orange Roses: Enthusiasm, desire, and energy.</p>
+                    <p>Purple Roses: Enchantment and mystery.</p>
+                    <p>Would you like information on growing roses, their history, or specific types?</p>
+                    <div class="collapse" id="knowmore">
+                    <p>Growing Roses: Tips on planting, pruning, and caring for roses, including soil types, sunlight needs, and pest control.
+                       </p>
+                       <p> History of Roses: The cultural significance, origins, and evolution of roses through time.</p>
+                        <p>Specific Types of Roses: Information on various species, hybrid roses, or their uses in landscaping and bouquets</p>
+            </div>
+                <button data-bs-target="#knowmore" data-bs-toggle="collapse">knowmore</button>
+        </div>
+    </section>
+    <section class="container-fluid">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2>Carnations</h2>
+                <p>Carnations are charming, versatile flowers with a rich history and a variety of symbolic meanings. They are known for their ruffled petals and long-lasting blooms, making them a favorite for bouquets and floral arrangements. Here's a closer look:
+                </p>
+                <p>Red Carnations: Love, admiration, and passion.
+                </p>
+                <p>White Carnations: Purity, innocence, and good luck.
+                </p>
+                <p>Pink Carnations: Gratitude and motherly love (often associated with Mother’s Day).
+                </p>
+                <p>Yellow Carnations: Disappointment or rejection.
+                </p>
+                <p>Purple Carnations: Capriciousness or unpredictability.
+                </p>
+            </div>
+            <div class="col-lg-6">
+                <img src="assets1/carnation-mixed-colors-1698269936258.webp" alt="" style="width: 100%; height: auto;">
+            </div>
+        </div>
+    </section>
+    <section class="container-fluid p-3">
+        <div class="row">
+            <div class="col-lg-6">
+                <img src="assets1/orchid-plants.jpg" alt="" style="width: 100%; height: auto;">
+            </div>
+            <div class="col-lg-6">
+                <h2>Orchid</h2>
+                <p>Orchids are a diverse and widespread family of flowering plants, known scientifically as Orchidaceae. They are admired for their intricate,
+                     colorful blooms and are among the largest families of flowering plants, with over 25,000 species and countless hybrids.                </p>
+
+                    <p>Epiphytic Orchids: Grow on trees or other structures, relying on air and rain for nutrients (e.g., Phalaenopsis, Cattleya).
+                    </p>
+                    <p>Terrestrial Orchids: Grow in soil, often in grassy or forested areas (e.g., Cymbidium).
+                    </p>
+                    <p>Lithophytic Orchids: Grow on rocks, absorbing nutrients from moss and detritus.
+                    </p>
+                    <h6>Habitat:</h6>
+                    <p>Orchids are found on every continent except Antarctica. They thrive in diverse environments, including tropical rainforests, grasslands, and even arid deserts.
+                    </p>
+                    <h6>Care Tips (for common orchids like Phalaenopsis):
+                    </h6>
+                       <p>Light: Indirect, bright light is ideal. Avoid direct sunlight.
+                    </p>
+                        <p>Watering: Water when the roots turn silvery; avoid waterlogging.
+                        </p>
+                        <p>Humidity: Maintain moderate to high humidity, around 50-70%.
+                        </p>
+                        <p>Temperature: Most orchids prefer temperatures between 60-80°F (15-27°C).
+                        </p>
+                        <p>Orchids symbolize beauty, love, and strength and are often associated with luxury and refinement. Are you looking for information on growing orchids, their symbolism, or a specific type?
+                        </p>
+            </div>
+        </div>
+    </section>
+    <section class="container-fluid">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2>Gerberas</h2>
+                <p>Gerberas, scientifically known as Gerbera jamesonii, are vibrant and cheerful flowering plants belonging to the daisy family Asteraceae. They are popular for their large, colorful blooms and are widely used in gardens, bouquets, and floral arrangements.
+                </p>
+                <p>Flowers: Large, daisy-like flowers in a range of bright colors, including red, orange, yellow, pink, white, and bi-colored varieties.
+                 The blooms can have single, semi-double, or double petal arrangements.
+                </p>
+                <p>Leaves: Broad, lobed, and often slightly hairy leaves, growing in a rosette pattern at the base.
+                </p>
+                <p>Size: Plants typically grow 10-18 inches (25-45 cm) tall, depending on the variety.
+                </p>
+                <h6>Habitat and Origin:
+                </h6>
+                <p>Gerberas are native to South Africa but are now cultivated worldwide.
+                     They thrive in warm climates and well-drained soils.
+                </p>
+            
+                <p>Symbolism: Gerberas represent cheerfulness, purity, and innocence. Different colors carry their own meanings, such as red for love, yellow for happiness, and white for purity.
+
+                </p>
+            </div>
+            <div class="col-lg-6">
+                <img src="assets1/SPPL078-1.jpg" alt="" style="width: 100%; height: auto;">
+            </div>
+        </div>
+    </section>
+    <section class="container-fluid p-3">
+        <div class="row">
+            <div class="col-lg-6">
+                <img src="assets1/lily_as_rainbow_mix_main.jpg" alt="" style="width: 100%; height: auto;">
+            </div>
+            <div class="col-lg-6">
+                <h2>Orchid</h2>
+                <p>Lilies, scientifically known as Lilium, are elegant flowering plants that belong to the family Liliaceae. They are prized for their large, showy blooms, pleasant fragrance,
+                     and diverse colors, making them a popular choice for gardens, bouquets, and symbolic occasions.</p>
+                     <h6>Types of Lilies</h6>
+                    <p>Asiatic Lilies:
+                        Early bloomers with upward-facing, unscented flowers.
+                        Available in vibrant colors like orange, red, and yellow.
+                        Easy to grow and hardy.</p>
+                    <p>Oriental Lilies:
+
+                        Later bloomers with large, fragrant flowers.
+                        Often white, pink, or bi-colored, with striking patterns.
+                        Require slightly acidic soil and are ideal for floral arrangements.
+                        
+                    </p>
+                    <p>Trumpet Lilies:
+
+                        Known for their tall stature and trumpet-shaped, fragrant flowers.
+                        Thrive in well-drained soils.
+                        
+                    </p>
+                    <p>Martagon Lilies:
+
+                        Features downward-facing, recurved petals and are well-suited for shaded areas.
+                        Sometimes called "Turk’s cap lilies."</p>
+                        <p>Longiflorum Lilies (Easter Lilies):
+
+                            White, fragrant blooms commonly associated with Easter celebrations.
+                            Represent purity and virtue.
+                            </p>
+                    <h6>Growing Lilies</h6>
+                    <p>Light: Full sun to partial shade. Ensure they get at least 6 hours of sunlight daily.
+                    </p>
+                    <p>Soil: Well-drained, loamy soil enriched with organic matter. A slightly acidic to neutral pH (6.0-7.0) is preferred.
+                    </p>
+                    <p>Planting: Plant bulbs in spring or fall, 4-6 inches deep and spaced 8-12 inches apart.
+                    </p>
+                    <p>Watering: Keep the soil moist but not waterlogged. Avoid overwatering to prevent bulb rot.
+                    </p>
+                    <p>Fertilizer: Use a balanced fertilizer during the growing season to encourage healthy blooms.
+                    </p>
+                    </div>
+        </div>
+    </section>
+    <section class="container-fluid">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2>Mixed Flowers</h2>
+                <p>Mixed flowers refer to arrangements or plantings that include a variety of flower species, colors, shapes, and sizes. These combinations can be designed to create visual interest, evoke specific emotions, or suit particular occasions. Mixed flowers are commonly seen in gardens, bouquets, floral arrangements, and wildflower meadows.
+                </p>
+                <h6>Benefits of Mixed Flowers:
+                </h6>
+                <p>Diversity: Mixing flowers offers a range of colors, textures, and shapes, enhancing visual appeal.
+                </p>
+                <p>Extended Bloom Time: Combining flowers with different blooming seasons ensures continuous beauty throughout the year.
+                </p>
+                <p>Pollinator Attraction: Mixed flowers attract various pollinators like bees, butterflies, and hummingbirds.</p>
+                <p>Customizable Themes: Colors and flower types can be tailored for weddings, celebrations, or specific garden themes.                </p>
+                <h6>Symbolism of Mixed Flowers:
+                </h6>
+                <p>Mixed flower arrangements often symbolize joy, abundance, and celebration.
+                    They can convey a range of emotions depending on the colors and types of flowers included.
+                </p>
+            <h6>Common Types of Mixed Flower Arrangements:            </h6>
+                <p>Garden Borders:
+
+                    Combines perennials and annuals.
+                    Examples: Roses, daisies, lilies, geraniums.</p>
+                    <p>Wildflower Mixes:
+
+                        Often include native and pollinator-friendly species.
+                        Examples: Cornflowers, poppies, sunflowers, and cosmos.
+                        </p>
+                        <p>Seasonal Bouquets:
+
+                            Spring: Tulips, daffodils, hyacinths.
+                            Summer: Lilies, roses, hydrangeas.
+                            Fall: Chrysanthemums, marigolds, asters.
+                            Winter: Poinsettias, holly, amaryllis.
+                            </p>
+                            <p>Occasion-Based Bouquets:
+
+                                Weddings: Lilies, roses, peonies.
+                                Funerals: White lilies, carnations, chrysanthemums.
+                                Celebrations: Gerberas, sunflowers, orchids.
+                                </p>
+            </div>
+            <div class="col-lg-6">
+                <img src="assets1/p-mixed-flower-bouquet-204936-m.webp" alt="" style="width: 100%; height: auto;">
+            </div>
+        </div>
+    </section>
+    <section class="container-fluid p-3">
+        <h1>Best seller</h1>
+        <div class="row">
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/1542107648DSC_7115-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Red roses</h6>
+                        <P>RS:800</P>                
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/1542367863GDS_0002-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Carnations</h6>
+                        <P>RS:900</P>                 
+                     
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/15720118078333-350x350.png" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Orchid</h6>
+                        <P>RS:1300</P>                 
+                     
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/165452129619-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Roses</h6>
+                        <P>RS:1200</P>                 
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/173520934318_1-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Mixed flowers</h6>
+                        <P>RS:1000</P>                 
+                     </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/_MG_2897-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Orchid</h6>
+                        <p>RS:625</p>
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+         </div>
+    </section>
+    <section class="container-fluid p-3">
+        <h1>Trending</h1>
+        <div class="row">
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/just-like-us-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Roses</h6>
+                        <P>RS:1800</P>                
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/carnation-magic-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Carnations</h6>
+                        <P>RS:900</P>                 
+                     
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/lovely-roses-bouqueta-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Lovely Roses</h6>
+                        <P>RS:2300</P>                 
+                     
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/pink-with-pineapple-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Pink Roses</h6>
+                        <P>RS:2200</P>                 
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/p-mixed-flower-bouquet-204936-m.webp" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Mixed flowers</h6>
+                        <P>RS:1200</P>                 
+                     </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/rosy-glory-350x350.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Pink roses</h6>
+                        <p>RS:625</p>
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+         </div>
+    </section>
+    <section class="container-fluid p-3">
+        <h1>For Special one</h1>
+        <div class="row">
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/1.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Royal elegant</h6>
+                        <P>RS:80</P>                
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/2.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Lily</h6>
+                        <P>RS:400</P>                 
+                     
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/3.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Rich chocolate paradise</h6>
+                        <P>RS:300</P>                 
+                     
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/4.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Blue Luxury collection</h6>
+                        <P>RS:2200</P>                 
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/5.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Yellow Lily</h6>
+                        <P>RS:1800</P>                 
+                     </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="assets1/6.jpg" alt="">
+                    <div class="card-body">
+                        <h6 class="card-title">Lily</h6>
+                        <p>RS:525</p>
+                    </div>
+                    <button>Add to cart</button>
+                </div>
+            </div>
+         </div>
+    </section>
+    <section class="container-fluid p-5 bg-body-secondary">
+        <div class="row">
+            <div class="col-lg-3">
+                <img src="assets1/download.png" alt="">
+            </div>
+            <div class="col-lg-3">
+                <h2>
+                    Types of flowers
+                </h2>
+                <p>Roses</p>
+                <p>Carnations</p>
+                <p>Orchid</p>
+                <p>Gerbera</p>
+                <p>Lilies</p>
+                <p>Mixed flowers</p>
+            </div>
+            <div class="col-lg-3">
+                <h2>contact with us</h2>
+                <p>+919564789456</p>
+                <h2>Connect with us</h2>
+                <img src="assets/download.jpg" alt="" style="width: 100%;">
+            </div>
+            <div class="col-lg-3 ">
+                <h3>QUICK ENQUIRY</h3>
+                <button class="first" style="width: 100px;">Name*</button>
+                <button class="first"  style=" width: 100px;">Email*</button>
+                <button class="first" style=" width: 100%;height: 25%;">Comment
+                    or Message*</button>
+                <button class="first" style="width: 100px;">SUBMIT</button>
+            </div>
+        </div>
+    </section>
+</body>

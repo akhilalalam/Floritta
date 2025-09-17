@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0px;
+}
+button{
+    color: blue;
+    border-color: blue;
+}
+.danger{
+    color: brown;
+}
+h6{
+    color: red;
+}
+.first{
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.deliver{
+    width:150px ;
+    background-color: cadetblue;
+    color: white;
+    border-radius: 10px;
+}
+.nav item{
+    width: 200px;
+}
+h5{
+    text-align: center;
+}

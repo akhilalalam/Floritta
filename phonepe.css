@@ -1,0 +1,33 @@
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0px;
+}
+.carousel-item img{
+    width: 100%;
+    height: 600px;
+}
+.container-fluid1{
+    position: relative;
+    left: 500px;
+}
+h5{
+    color: blue;
+}
+.container22{
+    background-color: blue;
+    color: white;
+}
+.container22  h1{
+    text-align: center;
+}
+.partner{
+    width: 200px;
+    height: 50px;
+    background-color: aqua;
+    position: relative;
+    left: 500px;
+    top: 10px;
+}
